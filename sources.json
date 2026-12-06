@@ -109,6 +109,28 @@
     "tag": "v0.11.3",
     "version": "0.11.3"
   },
+  "0.11.4": {
+    "platforms": {
+      "aarch64-darwin": {
+        "sha256": "sha256-dZwRCmIFg8YUarTgTeur4Mm95EouClEKg0OJRl9xoeY=",
+        "url": "https://github.com/nubjs/nub/releases/download/v0.11.4/nub-darwin-arm64.tar.gz"
+      },
+      "aarch64-linux": {
+        "sha256": "sha256-EuYZmOYqizWUR42qbA3nkb9AJ9jdqUAFWKYSg0Uzv0w=",
+        "url": "https://github.com/nubjs/nub/releases/download/v0.11.4/nub-linux-arm64.tar.gz"
+      },
+      "x86_64-darwin": {
+        "sha256": "sha256-FBESbdEfMaxQYBXRHwMDVck7A5I6kOvJeLCKW8WBlF4=",
+        "url": "https://github.com/nubjs/nub/releases/download/v0.11.4/nub-darwin-x64.tar.gz"
+      },
+      "x86_64-linux": {
+        "sha256": "sha256-ehmVPHYx23AvwYyt02Z4oapCbxkuik5aWgN3f2X683M=",
+        "url": "https://github.com/nubjs/nub/releases/download/v0.11.4/nub-linux-x64.tar.gz"
+      }
+    },
+    "tag": "v0.11.4",
+    "version": "0.11.4"
+  },
   "0.2.10": {
     "platforms": {
       "aarch64-darwin": {
@@ -772,23 +794,23 @@
   "latest": {
     "platforms": {
       "aarch64-darwin": {
-        "sha256": "sha256-+hwKvnWyUL2kpIq7KA+6YbCxT274iH3EPIs+2Vl1VLo=",
-        "url": "https://github.com/nubjs/nub/releases/download/v0.11.3/nub-darwin-arm64.tar.gz"
+        "sha256": "sha256-dZwRCmIFg8YUarTgTeur4Mm95EouClEKg0OJRl9xoeY=",
+        "url": "https://github.com/nubjs/nub/releases/download/v0.11.4/nub-darwin-arm64.tar.gz"
       },
       "aarch64-linux": {
-        "sha256": "sha256-krOKNYQOJDZ93VNa2IClDp8IAwcXO8NpLUTZcDD/1v0=",
-        "url": "https://github.com/nubjs/nub/releases/download/v0.11.3/nub-linux-arm64.tar.gz"
+        "sha256": "sha256-EuYZmOYqizWUR42qbA3nkb9AJ9jdqUAFWKYSg0Uzv0w=",
+        "url": "https://github.com/nubjs/nub/releases/download/v0.11.4/nub-linux-arm64.tar.gz"
       },
       "x86_64-darwin": {
-        "sha256": "sha256-mabyDSeqZkTXbtlTkywQlU3natbE+WPolmkMAqSNhI4=",
-        "url": "https://github.com/nubjs/nub/releases/download/v0.11.3/nub-darwin-x64.tar.gz"
+        "sha256": "sha256-FBESbdEfMaxQYBXRHwMDVck7A5I6kOvJeLCKW8WBlF4=",
+        "url": "https://github.com/nubjs/nub/releases/download/v0.11.4/nub-darwin-x64.tar.gz"
       },
       "x86_64-linux": {
-        "sha256": "sha256-NDCHnOYQkdmgF98fbiRZan01OXVgOeayFUNkOAxSb7g=",
-        "url": "https://github.com/nubjs/nub/releases/download/v0.11.3/nub-linux-x64.tar.gz"
+        "sha256": "sha256-ehmVPHYx23AvwYyt02Z4oapCbxkuik5aWgN3f2X683M=",
+        "url": "https://github.com/nubjs/nub/releases/download/v0.11.4/nub-linux-x64.tar.gz"
       }
     },
-    "tag": "v0.11.3",
-    "version": "0.11.3"
+    "tag": "v0.11.4",
+    "version": "0.11.4"
   }
 }
